@@ -21,3 +21,7 @@ Les fonctions de recherche en mode "ET" ou "OU" semblent parfaitement fonctionne
 * Macro non vide : il faut supprimer dans le dico l'image dans les listes correspondant aux anciens tags/personnes
 * Ajout dans le dico de l'image avec ses nouveaux tags / personnes
 * Mise à jour de l'image dans la liste de toutes les images
+
+# Problème vis à vis des macros : 
+L'image dont on modifie les macros, celle affichée en grand, est définie dans notre controleur comme "image_act" seulement à aucun moment on y assigne une image, il faudrait le faire lors de l'affichage en grand de l'image mais c'est impossible puisqu'on ne peut pas faire this.image_act dans le handler qui affiche notre image.
+Il est donc impossible de modifier les macros sans avoir une image sur laquelle appeler la fonction.
